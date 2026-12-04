@@ -272,9 +272,17 @@ main { padding-bottom: 3rem; }
 }
 .member-card { overflow: hidden; }
 .member-card img {
-  aspect-ratio: 4 / 4.2;
+  width: 100%;
+  aspect-ratio: 4 / 5;
   object-fit: cover;
+  object-position: center center;
+  display: block;
 }
+
+.member-card:first-child img {
+  object-position: center top;
+}
+
 .member-info { padding: 1.2rem 1.2rem 1.4rem; }
 .member-info h3 {
   margin: 0 0 0.2rem;
